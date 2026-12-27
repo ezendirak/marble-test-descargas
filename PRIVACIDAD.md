@@ -37,7 +37,7 @@ te propone borrarla.
 
 ## Cómo ver o borrar tus datos
 
-- **Tu progreso y tu identificador en el juego:** con la cuenta abierta, pulsa **Privacidad y tus datos** en el menú y
+- **Tu progreso y tu identificador en el juego:** con la cuenta abierta, pulsa **Privacidad y tus datos** en tu perfil y
   luego **Pedir que se borren**. También puedes escribir a <marbletest.game@gmail.com> con el identificador que aparece
   ahí, que es lo único que nos permite encontrarlos. Los borramos en un máximo de 30 días. Después de pedirlo, sal de la
   cuenta en el juego para que tu progreso no se vuelva a guardar.
